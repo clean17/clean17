@@ -1,7 +1,7 @@
 
 <div align=center>
   
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:feac5e,50:c779d0,100:4bc0c8&text=InWoo%20Park&fontAlign=25&fontAlignY=32&height=150&fontSize=50&fontColor=ffffff)
+<!--![header](https://capsule-render.vercel.app/api?type=waving&color=0:feac5e,50:c779d0,100:4bc0c8&text=InWoo%20Park&fontAlign=25&fontAlignY=32&height=150&fontSize=50&fontColor=ffffff)-->
   
   
 ## 성장중인 주니어 개발자 입니다.
