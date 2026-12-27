@@ -35,12 +35,13 @@ SQL 성능 최적화를 통한 기록물 조회 시간 약 80% 단축<br />
 
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" height="30" alt="Java">
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" height="30" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/MyBatis-B22222?style=for-the-badge" height="30" alt="MyBatis">
-
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" height="30" alt="Gradle">
+  
   <br>
 
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge" height="30" alt="Oracle">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="30" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MyBatis-B22222?style=for-the-badge" height="30" alt="MyBatis">
 
   <br>
 
@@ -62,6 +63,9 @@ SQL 성능 최적화를 통한 기록물 조회 시간 약 80% 단축<br />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="30" alt="Git">
   <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" height="30" alt="JUnit 5">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="30" alt="Python">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" height="30" alt="Redis">
+  <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" height="30" alt="NGINX">
+  
 
   <br><br>
 
