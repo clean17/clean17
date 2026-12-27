@@ -33,33 +33,23 @@ SQL 성능 최적화를 통한 기록물 조회 시간 약 80% 단축<br />
 
   <br>
 
-  <p><strong>Backend</strong></p>
-
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" height="30" alt="Java">
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" height="30" alt="Spring Boot">
   <img src="https://img.shields.io/badge/MyBatis-B22222?style=for-the-badge" height="30" alt="MyBatis">
-  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" height="30" alt="Spring Data JPA">
 
-  <br><br>
-
-  <p><strong>Database</strong></p>
+  <br>
 
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge" height="30" alt="Oracle">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="30" alt="MySQL">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="30" alt="PostgreSQL">
 
-  <br><br>
-
-  <p><strong>Frontend</strong></p>
+  <br>
 
   <img src="https://img.shields.io/badge/JSP-2F5D7C?style=for-the-badge" height="30" alt="JSP">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="30" alt="JavaScript">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="30" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="30" alt="TypeScript">
 
-  <br><br>
-
-  <p><strong>Infrastructure</strong></p>
+  <br>
 
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="30" alt="Linux">
   <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" height="30" alt="Apache Tomcat">
@@ -67,9 +57,7 @@ SQL 성능 최적화를 통한 기록물 조회 시간 약 80% 단축<br />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="30" alt="Docker">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" height="30" alt="AWS">
 
-  <br><br>
-
-  <p><strong>Tools & Testing</strong></p>
+  <br>
 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="30" alt="Git">
   <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" height="30" alt="JUnit 5">
