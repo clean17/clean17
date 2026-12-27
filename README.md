@@ -6,26 +6,19 @@
   
 ## Java 기반 웹 개발자
 
-Java와 Spring Boot를 기반으로 웹 애플리케이션을 개발하고 운영합니다.
-
+Java와 Spring Boot를 기반으로 웹 애플리케이션을 개발하고 운영합니다.<br>
 서버 비즈니스 로직과 SQL을 주로 담당하며, JSP와 JavaScript를 활용한 화면 개발부터 Linux 기반 운영 환경의 장애 대응까지 경험했습니다.
 
-<!-- **포트폴리오 :**  [My GitHub Page](https://clean17.github.io/) -->
-
-**블로그 :** <a href="https://velog.io/@merci">https://velog.io/@merci</a>
-
-**이메일 :** piw940317@gmail.com
-
-<br />
+<br>
 
 <h3> Experience</h3>
 
-<br />
+SQL 성능 최적화를 통한 기록물 조회 시간 약 80% 단축<br>
+엑셀 일괄 등록 및 SNS 웹기록물 수집 비동기 처리<br>
+대용량 데이터 분할 처리 및 공통 모듈 개발<br>
+운영 환경의 장애 분석 및 트러블슈팅<br>
 
-SQL 성능 최적화를 통한 기록물 조회 시간 약 80% 단축<br />
-엑셀 일괄 등록 및 SNS 웹기록물 수집 비동기 처리<br />
-대용량 데이터 분할 처리 및 공통 모듈 개발<br />
-운영 환경의 장애 분석 및 트러블슈팅<br />
+<br>
 
 <div align="center">
 
@@ -70,3 +63,8 @@ SQL 성능 최적화를 통한 기록물 조회 시간 약 80% 단축<br />
   <br><br>
 
 </div>
+
+<!-- **포트폴리오 :**  [My GitHub Page](https://clean17.github.io/) -->
+
+**블로그 :** <a href="https://velog.io/@merci">https://velog.io/@merci</a><br>
+**이메일 :** piw940317@gmail.com
